@@ -1,0 +1,15 @@
+{
+  "name": "alpesh-gutenberg-portfolio-blocks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom Gutenberg blocks portfolio plugin",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style src"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

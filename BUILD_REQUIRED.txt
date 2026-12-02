@@ -1,0 +1,1 @@
+Before activating this plugin, run `npm install` and `npm run build` in this folder. The generated build/ directory is required and should be committed to GitHub.
